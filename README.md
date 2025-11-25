@@ -95,11 +95,15 @@ Random Forest, GridSearchCV, Tuning seuil, Features Engineering, XGBoost, EarlyS
 ### **3\. Contenu du Repository**
 
 Voici la liste des fichiers et liens importants pour évaluer notre travail :
-[Lien de la vidéo de présentation](https://youtu.be/lmajE8jrIjg)
 
 * **notebook.ipynb** : Le code complet (EDA, Preprocessing, Modélisation) avec commentaires.  
 * **submission.csv** : Nos prédictions sur le fichier test.csv.  
-* **readme.md** : Ce présent rapport.  
+* **readme.md** : Ce présent rapport.
+
+  **🔗 Liens Utiles :**
+
+* [**LIEN VERS LA VIDÉO DE PRÉSENTATION** (YouTube)]((https://youtu.be/lmajE8jrIjg)  
+
 
 ### **4\. Réponses aux Questions d'Analyse**
 
